@@ -99,16 +99,22 @@ Social, demographic, and behavioral data alone—without any prior grades—can 
 ---
 
 ## 7. How to Run Locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com
-   cd Student_Academic_success_Prediction
-   ```
-2. Install dependencies:
-   ```bash
-   pip install pandas scikit-learn tabulate
-   ```
-3. Run the script:
-   ```bash
-   python predict_academic_success.py
-   ```
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/en14007-ui/Student_Academic_success_Prediction.git
+cd Student_Academic_success_Prediction
+```
+
+2. **Install dependencies:**
+
+```bash
+pip install -r requirements.txt
+```
+
+3. **Run the script:**
+
+```bash
+python predict_academic_success.py
+```
