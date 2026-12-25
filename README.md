@@ -101,7 +101,7 @@ Social, demographic, and behavioral data alone—without any prior grades—can 
 ## 7. How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com<your-username>/Student_Academic_success_Prediction.git
+   git clone https://github.com
    cd Student_Academic_success_Prediction
    ```
 2. Install dependencies:
@@ -110,5 +110,5 @@ Social, demographic, and behavioral data alone—without any prior grades—can 
    ```
 3. Run the script:
    ```bash
-   python main.py
+   python predict_academic_success.py
    ```
