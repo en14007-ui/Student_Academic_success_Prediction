@@ -53,7 +53,7 @@ This project builds on the Kaggle notebook [Classic ML models for the StAlcoCons
 ---
 
 ## 4. Experimental Setup and Evaluation
-The pipeline is implemented in Python (`main.py`) using `pandas` and `scikit-learn`:
+The pipeline is implemented in Python (`predict_academic_success.py`) using `pandas` and `scikit-learn`:
 
 1. **Preprocessing:** Dropped `G1`, `G2`, and `G3`, one-hot encoded categorical variables (`pd.get_dummies(drop_first=True)`), and standardized all features (`StandardScaler`).
 2. **Train/Test Split:** 80% training set (**316 students**) and 20% unseen test set (**79 students**) with `random_state=42`.
